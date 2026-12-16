@@ -1,0 +1,99 @@
+{
+  "clauses": [
+    {
+      "excerpt": "finite alphabet",
+      "id": "alphabet",
+      "lean_fragment": "∃ q n : ℕ, 2 ≤ q",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "nontrivial",
+      "id": "nontrivial",
+      "lean_fragment": "2 < C.card ∧ C.card < q ^ n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "perfect",
+      "id": "perfect",
+      "lean_fragment": "∃! c, c ∈ C ∧ hammingDist y c ≤ t",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "2-error-correcting",
+      "id": "radius",
+      "lean_fragment": "perfect37196 2 C",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "other than the ternary Golay code",
+      "id": "exception",
+      "lean_fragment": "(q, n) ≠ (3, 11)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-0e5fd70a6c21c44b5959aa433191c5078449ef4c",
+  "reading": {
+    "en": {
+      "contribution": "Any example would require a non-prime-power alphabet by the prime-power classification.",
+      "credit": "The Garden asks for an example. Delsarte and Goethals justify excluding the ternary Golay parameters. Bennett gives partial nonexistence results.",
+      "motivation": "The outstanding case concerns alphabets whose size has at least two different prime factors.",
+      "statement": "Is there a finite alphabet of size $q\\ge2$ and a length $n\\ge1$ with $(q,n)\\ne(3,11)$ admitting a nontrivial perfect radius-two code?",
+      "title": "Can another perfect two-error-correcting code exist?"
+    },
+    "zh": {
+      "contribution": "由素幂情形的分类，若有这样的码，字母表大小必定不是素幂。",
+      "credit": "题库询问是否有例子。Delsarte 和 Goethals 的唯一性结果说明可按参数排除三元 Golay 码。Bennett 排除了部分字母表大小。",
+      "motivation": "剩余情形要求字母表大小至少有两个不同素因子。",
+      "statement": "是否存在字母表大小 $q\\ge2$、码长 $n\\ge1$ 且 $(q,n)\\ne(3,11)$ 的非平凡完美二重纠错码？",
+      "title": "还有其他非平凡完美二重纠错码吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-110758-B9DF-PerfectTwoErrorCodesOutsideTheTernaryGolayParameters",
+  "review_scope": {
+    "boundary_cases": "For lengths one and two a single radius-two ball covers the space. A perfect code there must be trivial.",
+    "correspondence": {
+      "conclusion": "Any example would require a non-prime-power alphabet by the prime-power classification.",
+      "correspondence": "Bennett's Theorems 2 and 4 cover many alphabet sizes, including 94 and 166, but do not address every non-prime-power size. A radius-two partition at length eleven over three symbols forces size 729 by sphere counting. Uniqueness at these parameters applies without a linearity assumption.",
+      "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+      "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Nontrivial codes have more than two words and are proper subsets of the word space.",
+      "reviewer": "site-review-jKcopF4sB5MkiOFeqDiumQlj3ogMDAtgvYOIQfaQ0Xo",
+      "scope": "Bennett's Theorems 2 and 4 cover many alphabet sizes, including 94 and 166, but do not address every non-prime-power size. A radius-two partition at length eleven over three symbols forces size 729 by sphere counting. Uniqueness at these parameters applies without a linearity assumption.",
+      "source_statement": "Is there a finite alphabet of size $q\\ge2$ and a length $n\\ge1$ with $(q,n)\\ne(3,11)$ admitting a nontrivial perfect radius-two code?"
+    },
+    "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+    "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Nontrivial codes have more than two words and are proper subsets of the word space.",
+    "nonvacuity": "The ternary Golay code meets the other hypotheses, illustrating why an exception is needed.",
+    "preparer": "site-publication-0e5fd70a6c21c44b5959aa433191c5078449ef4c",
+    "reviewer": "site-review-jKcopF4sB5MkiOFeqDiumQlj3ogMDAtgvYOIQfaQ0Xo",
+    "source_sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc",
+    "target_digest": "2d47748006127b11ac1a17b2c69bd596469a347b90328443a2d9064aae97ce4b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Open Problem Garden (davidcullen)"
+    ],
+    "locator": "Open Problem Garden, node 37196, Conjecture",
+    "path": "README.md",
+    "prior_credit": "The Garden asks for an example. Delsarte and Goethals justify excluding the ternary Golay parameters. Bennett gives partial nonexistence results.",
+    "revision": "0e5fd70a6c21c44b5959aa433191c5078449ef4c",
+    "sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc"
+  },
+  "source_digest": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc",
+  "sources": {
+    "README.md": {
+      "sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.InformationTheory.Hamming\n\nabbrev Word37196 (q n : ℕ) := Fin n → Fin q\nabbrev Code37196 (q n : ℕ) := Finset (Word37196 q n)\n\ndef perfect37196 {q n : ℕ} (t : ℕ) (C : Code37196 q n) : Prop :=\n  ∀ y, ∃! c, c ∈ C ∧ hammingDist y c ≤ t\n\ndef nontrivial37196 {q n : ℕ} (C : Code37196 q n) : Prop :=\n  2 < C.card ∧ C.card < q ^ n\n\ndef wishpool_target_prop : Prop :=\n  ∃ q n : ℕ, 2 ≤ q ∧ 0 < n ∧ (q, n) ≠ (3, 11) ∧\n    ∃ C : Code37196 q n, nontrivial37196 C ∧ perfect37196 2 C",
+    "state": "preparing",
+    "target_digest": "2d47748006127b11ac1a17b2c69bd596469a347b90328443a2d9064aae97ce4b"
+  },
+  "target_id": "proposition"
+}

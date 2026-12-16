@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One symbol or length zero would leave a single word.",
+      "clause": "alphabet",
+      "conclusion": "The witness carries both parameters with it.",
+      "definitions": "Words are the maps from the length index type to the alphabet.",
+      "dependencies": "Uses finite index types of the pinned Mathlib.",
+      "hypotheses": "The alphabet has at least two symbols and the length is positive.",
+      "nonvacuity": "The ternary Golay parameters satisfy these bounds.",
+      "quantifiers": "Existential over the alphabet size and the length.",
+      "scope_and_credit": "The printed question says over any finite alphabet.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The one-word and two-word codes are excluded by the first inequality.",
+      "clause": "nontrivial",
+      "conclusion": "Only such codes count as answers to the question.",
+      "definitions": "More than two codewords and fewer than all words.",
+      "dependencies": "Uses the cardinality of a finite set and the order on naturals.",
+      "hypotheses": "The code is a proper subset with at least three words.",
+      "nonvacuity": "The ternary Golay code has seven hundred twenty-nine words.",
+      "quantifiers": "Two strict inequalities on the number of codewords.",
+      "scope_and_credit": "The printed question says nontrivial and the next row defines it.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Two centres at equal distance would break uniqueness.",
+      "clause": "perfect",
+      "conclusion": "The balls around codewords partition the word space.",
+      "definitions": "Exactly one codeword within Hamming distance of the radius.",
+      "dependencies": "Uses the Hamming distance of the pinned Mathlib.",
+      "hypotheses": "No linearity or structure is assumed on the code.",
+      "nonvacuity": "Hamming and Golay codes satisfy this predicate.",
+      "quantifiers": "Universal over words and unique existence of the centre.",
+      "scope_and_credit": "The printed question says perfect, in the standard sense.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Radius one is the Hamming case and lies in another row.",
+      "clause": "radius",
+      "conclusion": "The sought code corrects exactly two errors.",
+      "definitions": "Two-error-correcting is perfection at radius two.",
+      "dependencies": "Uses the radius argument of the perfection predicate.",
+      "hypotheses": "No other radius enters this row.",
+      "nonvacuity": "The ternary Golay code is perfect at radius two.",
+      "quantifiers": "The radius is fixed to two in this row.",
+      "scope_and_credit": "The printed question says 2-error-correcting.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Ternary codes of other lengths remain in scope.",
+      "clause": "exception",
+      "conclusion": "Only other parameters can answer the question.",
+      "definitions": "The pair of alphabet size and length is compared with three and eleven.",
+      "dependencies": "Uses equality of pairs of natural numbers.",
+      "hypotheses": "Codes at those parameters are excluded from the search.",
+      "nonvacuity": "Other non-prime-power alphabets remain open.",
+      "quantifiers": "A disequality of the pair of parameters.",
+      "scope_and_credit": "The printed question excepts the ternary Golay code, unique at those parameters.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e8e684bdd3eef4cb79ed9702640bea3d9763160c5090d8fc2c782e5270d0ae37",
+  "repository": "lean4human/L4H-20261216-110758-B9DF-PerfectTwoErrorCodesOutsideTheTernaryGolayParameters",
+  "reviewer_operation": "site-review-jKcopF4sB5MkiOFeqDiumQlj3ogMDAtgvYOIQfaQ0Xo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The printed conjecture asks whether a nontrivial perfect two-error-correcting code exists over any finite alphabet other than the ternary Golay code. The target asks for an alphabet size of at least two, a positive length, parameters other than ternary length eleven, and a nontrivial perfect radius-two code, which is that question with the exception made precise by the uniqueness at those parameters.",
+  "source_digest": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc",
+  "target_id": "proposition"
+}
