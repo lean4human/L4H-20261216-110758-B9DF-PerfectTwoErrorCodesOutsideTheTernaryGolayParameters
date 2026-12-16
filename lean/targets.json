@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-110758-B9DF-PerfectTwoErrorCodesOutsideTheTernaryGolayParameters",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2d47748006127b11ac1a17b2c69bd596469a347b90328443a2d9064aae97ce4b",
+      "source": {
+        "revision": "0e5fd70a6c21c44b5959aa433191c5078449ef4c",
+        "path": "README.md",
+        "sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc",
+        "authors": [
+          "Open Problem Garden (davidcullen)"
+        ],
+        "locator": "Open Problem Garden, node 37196, Conjecture",
+        "prior_credit": "The Garden asks for an example. Delsarte and Goethals justify excluding the ternary Golay parameters. Bennett gives partial nonexistence results."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is there a finite alphabet of size $q\\ge2$ and a length $n\\ge1$ with $(q,n)\\ne(3,11)$ admitting a nontrivial perfect radius-two code?",
+          "title": "Can another perfect two-error-correcting code exist?",
+          "value": "Any example would require a non-prime-power alphabet by the prime-power classification."
+        },
+        "zh": {
+          "statement": "是否存在字母表大小 $q\\ge2$、码长 $n\\ge1$ 且 $(q,n)\\ne(3,11)$ 的非平凡完美二重纠错码？",
+          "title": "还有其他非平凡完美二重纠错码吗？",
+          "value": "由素幂情形的分类，若有这样的码，字母表大小必定不是素幂。"
+        }
+      }
+    }
+  }
 }
