@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2d47748006127b11ac1a17b2c69bd596469a347b90328443a2d9064aae97ce4b",
-      "source": {
-        "revision": "0e5fd70a6c21c44b5959aa433191c5078449ef4c",
-        "path": "README.md",
-        "sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc",
-        "authors": [
-          "Open Problem Garden (davidcullen)"
-        ],
-        "locator": "Open Problem Garden, node 37196, Conjecture",
-        "prior_credit": "The Garden asks for an example. Delsarte and Goethals justify excluding the ternary Golay parameters. Bennett gives partial nonexistence results."
-      },
       "reading": {
         "en": {
           "statement": "Is there a finite alphabet of size $q\\ge2$ and a length $n\\ge1$ with $(q,n)\\ne(3,11)$ admitting a nontrivial perfect radius-two code?",
@@ -35,7 +23,43 @@
           "title": "还有其他非平凡完美二重纠错码吗？",
           "value": "由素幂情形的分类，若有这样的码，字母表大小必定不是素幂。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For lengths one and two a single radius-two ball covers the space. A perfect code there must be trivial.",
+        "correspondence": {
+          "conclusion": "Any example would require a non-prime-power alphabet by the prime-power classification.",
+          "correspondence": "Bennett's Theorems 2 and 4 cover many alphabet sizes, including 94 and 166, but do not address every non-prime-power size. A radius-two partition at length eleven over three symbols forces size 729 by sphere counting. Uniqueness at these parameters applies without a linearity assumption.",
+          "definitions": "Word37196 is a function space on n coordinates. Finset membership allows arbitrary codes. The unique-existence quantifier tests one covering center for each received word.",
+          "hypotheses": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Nontrivial codes have more than two words and are proper subsets of the word space.",
+          "reviewer": "site-review-jKcopF4sB5MkiOFeqDiumQlj3ogMDAtgvYOIQfaQ0Xo",
+          "scope": "Bennett's Theorems 2 and 4 cover many alphabet sizes, including 94 and 166, but do not address every non-prime-power size. A radius-two partition at length eleven over three symbols forces size 729 by sphere counting. Uniqueness at these parameters applies without a linearity assumption.",
+          "source_statement": "Is there a finite alphabet of size $q\\ge2$ and a length $n\\ge1$ with $(q,n)\\ne(3,11)$ admitting a nontrivial perfect radius-two code?"
+        },
+        "dependencies": "Mathlib Hamming distance, finite types and finite sets.",
+        "domains": "Words are length-n vectors over q symbols. Perfection at radius t means every word has exactly one codeword within Hamming distance t. Nontrivial codes have more than two words and are proper subsets of the word space.",
+        "evidence": {
+          "audit_sha256": "6c41a41baf305596419b3aedadf1209298055299aa07be234c02e7a0898d7cd8",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e8e684bdd3eef4cb79ed9702640bea3d9763160c5090d8fc2c782e5270d0ae37"
+        },
+        "nonvacuity": "The ternary Golay code meets the other hypotheses, illustrating why an exception is needed.",
+        "preparer": "site-publication-0e5fd70a6c21c44b5959aa433191c5078449ef4c",
+        "reviewer": "site-review-jKcopF4sB5MkiOFeqDiumQlj3ogMDAtgvYOIQfaQ0Xo",
+        "source_sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc",
+        "target_digest": "2d47748006127b11ac1a17b2c69bd596469a347b90328443a2d9064aae97ce4b"
+      },
+      "source": {
+        "authors": [
+          "Open Problem Garden (davidcullen)"
+        ],
+        "locator": "Open Problem Garden, node 37196, Conjecture",
+        "path": "README.md",
+        "prior_credit": "The Garden asks for an example. Delsarte and Goethals justify excluding the ternary Golay parameters. Bennett gives partial nonexistence results.",
+        "revision": "0e5fd70a6c21c44b5959aa433191c5078449ef4c",
+        "sha256": "c7f48b18180658c6bcf1d0cb8e9c8f5b85dce9926a0d8ec539223bb3d50828dc"
+      },
+      "state": "ready",
+      "target_digest": "2d47748006127b11ac1a17b2c69bd596469a347b90328443a2d9064aae97ce4b"
     }
   }
 }
